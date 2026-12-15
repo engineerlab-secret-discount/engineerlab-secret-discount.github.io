@@ -12,7 +12,7 @@
 
 ## 변경점
 - 기존 주소와 네이버·Google 사이트 소유확인 메타 태그 유지
-- 실제 제휴 URL: https://www.engineerlab.co.kr/events/partner?partnerID=e7288
+- 실제 제휴 링크는 메인 페이지의 #coupon-issue 섹션에 한 번만 배치하며, 나머지 연결은 해당 섹션으로 이동하는 내부 링크로 통일
 - 할인코드 중심 홈, 발급, 결제, 강좌, 문제 해결, 사이트 소개 6페이지
 - 정적 HTML, CSS, 로컬 JS. 별도 빌드·서버·결제 서비스 불필요
 - sitemap.xml, rss.xml, robots.txt, canonical, OG, JSON-LD, manifest, 404 noindex
